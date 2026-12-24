@@ -5,32 +5,32 @@ body {
     background-color: #fdf9f5;
 }
 
+/* 상단 고정 영역 */
 .wrap{
     display: block;
-    margin-top: 150px;
+    margin-top: 110px;
 }
 
 .left{
-    position: fixed;
+    position: sticky;
     top: 89px;
-    left: 0;
-    z-index: 90;
+    z-index: 50;
     width: 100%;
-    padding: 12px 7vw;
+    padding: 10px 7vw;
     box-sizing: border-box;
     background: transparent;
-    backdrop-filter: none;
-    -webkit-backdrop-filter: none;
 }
 
 .left .list{
-    position: static;
+    position: relative;
     top: auto;
     display: flex;
     flex-wrap: wrap;
     align-items: center;
     justify-content: center;
     gap: 8px 20px;
+    width: 100%;
+    background: transparent;
 }
 
 .left .list li{
@@ -56,7 +56,7 @@ body {
 
 .right{
     width: 100%;
-    padding: 0 7vw;
+    padding: 20px 7vw 0;
     box-sizing: border-box;
 }
 
@@ -212,11 +212,6 @@ body {
     transform: translate(-50%,0);
 }
 
-.pop .cont .pop-img {
-    width: 100%;
-    height: auto;
-}
-
 .pop .x-btn{
     width: 50px;
     height: 50px;
@@ -249,10 +244,10 @@ footer {
 
 header {
     position: fixed;
-    z-index: 120;
     top: 34px;
     left: 50%;
     right: auto;
+    z-index: 1000;
     width: 1600px;
     height: 55px;
     max-width: calc(100% - 48px);
